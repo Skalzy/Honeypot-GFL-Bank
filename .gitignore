@@ -1,0 +1,18 @@
+# SSH host private key: generated on first run, never commit it
+server.key
+*.key
+
+# Captured attacker data (IPs, passwords, commands)
+honeypot.db
+*.db
+honeypot_activity.log
+*.log
+
+# Local backups
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
